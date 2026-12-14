@@ -1,0 +1,22 @@
+# GitHub 언어 통계(Linguist) 설정
+# 숙소·객실·지역별 검색 결과 페이지는 같은 템플릿을 복사해 내용만 바꾼 파일이라
+# 저장소 언어 비율이 HTML로 크게 기울지 않도록 통계에서 뺍니다. (파일은 그대로 남아 있습니다)
+*.html linguist-detectable=false
+
+# 직접 설계한 핵심 페이지는 그대로 셉니다.
+main.html linguist-detectable
+메인_로그인전.html linguist-detectable
+introduce.html linguist-detectable
+mypage.html linguist-detectable
+question.html linguist-detectable
+reservation.html linguist-detectable
+숙소상세.html linguist-detectable
+숙소상세페이지.html linguist-detectable
+로그인.html linguist-detectable
+회원가입.html linguist-detectable
+예약[[:space:]]및[[:space:]]결제창.html linguist-detectable
+예약내역.html linguist-detectable
+내정보관리.html linguist-detectable
+찜목록.html linguist-detectable
+쿠폰받기.html linguist-detectable
+이벤트소개.html linguist-detectable
